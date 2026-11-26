@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="池田さんの美容料理Instagramアカウント案5案を比較できるページです">
+  <title>池田さんの美容料理アカウント案</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --page: #f8f7fc;
+      --paper: #ffffff;
+      --ink: #332743;
+      --muted: #62586f;
+      --line: #e7e1ee;
+      --accent: #79679b;
+      --shadow: 0 18px 44px rgba(79, 61, 105, 0.08);
+      --radius: 24px;
+      --sans: "Hiragino Sans", "Yu Gothic", "YuGothic", Meiryo, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { background: var(--page); }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 8% 2%, rgba(240, 213, 230, 0.62), transparent 28rem),
+        radial-gradient(circle at 92% 8%, rgba(218, 227, 247, 0.72), transparent 26rem),
+        var(--page);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.85;
+      overflow-wrap: anywhere;
+    }
+
+    main {
+      width: min(960px, calc(100% - 40px));
+      margin-inline: auto;
+      padding: clamp(44px, 8vw, 92px) 0 72px;
+    }
+
+    header {
+      max-width: 700px;
+      margin-bottom: clamp(30px, 6vw, 52px);
+    }
+
+    h1, h2, p { margin: 0; }
+
+    h1 {
+      font-size: clamp(30px, 6vw, 52px);
+      line-height: 1.35;
+      letter-spacing: 0.02em;
+    }
+
+    .intro {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .plans {
+      display: grid;
+      gap: 22px;
+    }
+
+    article {
+      position: relative;
+      padding: clamp(24px, 5vw, 42px);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--paper);
+      box-shadow: var(--shadow);
+      isolation: isolate;
+      overflow: hidden;
+    }
+
+    article::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 7px;
+      background: var(--plan-color);
+    }
+
+    article::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      top: -74px;
+      right: -62px;
+      width: 180px;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: var(--plan-wash);
+    }
+
+    article:nth-child(1) { --plan-color: #d38aa9; --plan-wash: #fae8f0; }
+    article:nth-child(2) { --plan-color: #8c82bf; --plan-wash: #eeeafb; }
+    article:nth-child(3) { --plan-color: #6fa5a0; --plan-wash: #e6f4f1; }
+    article:nth-child(4) { --plan-color: #799ac7; --plan-wash: #e9f0fb; }
+    article:nth-child(5) { --plan-color: #c8937c; --plan-wash: #faeee9; }
+
+    .plan-name {
+      padding-right: 54px;
+      font-size: clamp(21px, 3.5vw, 30px);
+      line-height: 1.48;
+      letter-spacing: 0.01em;
+    }
+
+    .details {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(220px, 0.68fr);
+      gap: clamp(18px, 4vw, 38px);
+      margin-top: 24px;
+    }
+
+    .detail {
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+    }
+
+    .label {
+      margin-bottom: 6px;
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+    }
+
+    .detail p:last-child { color: var(--muted); }
+
+    .specialty p:last-child {
+      color: var(--ink);
+      font-size: 1.03rem;
+      font-weight: 700;
+    }
+
+    @media (max-width: 680px) {
+      main {
+        width: min(100% - 28px, 960px);
+        padding-top: 38px;
+      }
+
+      .details { grid-template-columns: 1fr; }
+      article { border-radius: 20px; }
+      .plan-name { padding-right: 12px; }
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --page: #191521;
+        --paper: #241e2e;
+        --ink: #f4eef9;
+        --muted: #c8bed2;
+        --line: #40364e;
+        --accent: #c7b5e7;
+        --shadow: 0 18px 44px rgba(7, 5, 10, 0.24);
+      }
+
+      body {
+        background:
+          radial-gradient(circle at 8% 2%, rgba(115, 67, 96, 0.3), transparent 28rem),
+          radial-gradient(circle at 92% 8%, rgba(69, 82, 128, 0.32), transparent 26rem),
+          var(--page);
+      }
+
+      article::after { opacity: 0.1; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      main { width: 100%; padding: 0; }
+      article { break-inside: avoid; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>池田さんの美容料理アカウント案</h1>
+      <p class="intro">料理の見せ方と特化ジャンルが異なる5つの方向性</p>
+    </header>
+
+    <section class="plans" aria-label="美容料理アカウント案5案">
+      <article>
+        <h2 class="plan-name">〇〇｜夫も喜ぶ食べるスキンケアごはん</h2>
+        <div class="details">
+          <div class="detail">
+            <p class="label">コンセプト</p>
+            <p>36歳エステティシャンが作る、夫婦で同じものを食べながら肌と身体を整える美容ごはん。肉・魚・野菜をまとめて蒸し、忙しい夜でも一食を簡単に完成させます。</p>
+          </div>
+          <div class="detail specialty">
+            <p class="label">何に特化するか</p>
+            <p>フライパンで作る包み蒸し美容定食</p>
+          </div>
+        </div>
+      </article>
+
+      <article>
+        <h2 class="plan-name">〇〇｜36歳エステティシャンの食べる美容法</h2>
+        <div class="details">
+          <div class="detail">
+            <p class="label">コンセプト</p>
+            <p>毛穴・皮脂・大人ニキビに悩んできたエステティシャンが、肌のために普段食べている美容デリを紹介。野菜だけでなく、肉・魚・卵もしっかり食べられる一皿にします。</p>
+          </div>
+          <div class="detail specialty">
+            <p class="label">何に特化するか</p>
+            <p>10分で作る主菜になる美肌デリプレート</p>
+          </div>
+        </div>
+      </article>
+
+      <article>
+        <h2 class="plan-name">〇〇｜夜から肌を整える夫婦ごはん</h2>
+        <div class="details">
+          <div class="detail">
+            <p class="label">コンセプト</p>
+            <p>仕事や育児で余裕がない日でも、夜ごはんから美容を続けたい夫婦に向けた時短レシピ。材料を重ねてレンジに入れるだけで、肉・魚・野菜を一度に食べられます。</p>
+          </div>
+          <div class="detail specialty">
+            <p class="label">何に特化するか</p>
+            <p>耐熱ボウル1つで作るレンチン美容ごはん</p>
+          </div>
+        </div>
+      </article>
+
+      <article>
+        <h2 class="plan-name">〇〇｜産後、食事からきれいを取り戻す36歳</h2>
+        <div class="details">
+          <div class="detail">
+            <p class="label">コンセプト</p>
+            <p>妊娠・出産を経た36歳エステティシャンが、肌や体型の変化と向き合いながら食事を整える記録。鍋に食材を重ね、家族で食べられるメイン料理を手軽に作ります。</p>
+          </div>
+          <div class="detail specialty">
+            <p class="label">何に特化するか</p>
+            <p>無水鍋で作るほったらかし重ね蒸し</p>
+          </div>
+        </div>
+      </article>
+
+      <article>
+        <h2 class="plan-name">〇〇｜麹で整える夫婦の美容ごはん</h2>
+        <div class="details">
+          <div class="detail">
+            <p class="label">コンセプト</p>
+            <p>美容にお金をかけてきたエステティシャンが、毎日の調味料から食事を見直す美容ごはん。麹のうま味を生かし、夫も満足できる肉・魚のおかずを紹介します。</p>
+          </div>
+          <div class="detail specialty">
+            <p class="label">何に特化するか</p>
+            <p>麹・発酵ダレで食べる美容蒸しおかず</p>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
